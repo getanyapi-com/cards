@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "anyapi-cards",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-09-02",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "cards", "database_id": "90242aef-edb8-402c-ad95-d3c2e73db52a", "migrations_dir": "migrations" }
+  ],
+  "vars": {
+    "PUBLIC_ORIGIN": "https://getanyapi.com",
+    "ANYAPI_ORIGIN": "https://api.getanyapi.com",
+    "OPENROUTER_MODEL": "z-ai/glm-5.3-flash",
+    "DAILY_SPEND_CAP_USD": "50"
+  },
+  "observability": { "enabled": true }
+}

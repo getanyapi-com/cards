@@ -1,0 +1,20 @@
+import { Link } from 'react-router';
+
+export function Wordmark() {
+  return (
+    <Link to="/" className="wordmark" aria-label="AnyAPI Cards home">
+      <svg className="tag" viewBox="8.3 4 36 36" aria-hidden="true">
+        <path d="M26 6h12a4 4 0 0 1 4 4v12L27.7 36.3a2.4 2.4 0 0 1-3.4 0L11.7 23.7a2.4 2.4 0 0 1 .1-3.5Z" fill="#1f4fe0" />
+        <circle cx="34" cy="13.5" r="2.9" fill="none" stroke="#fff" strokeWidth="2.4" />
+        <g stroke="#fff" strokeWidth="2.9" strokeLinecap="round">
+          <line x1="24.5" y1="17" x2="24.5" y2="29" />
+          <line x1="24.5" y1="17" x2="24.5" y2="29" transform="rotate(60 24.5 23)" />
+          <line x1="24.5" y1="17" x2="24.5" y2="29" transform="rotate(120 24.5 23)" />
+        </g>
+      </svg>
+      <span>
+        <span className="any">any</span>api cards
+      </span>
+    </Link>
+  );
+}
