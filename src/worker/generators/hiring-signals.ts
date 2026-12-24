@@ -17,7 +17,7 @@ interface Role {
 const LIMIT = 10;
 
 async function linkedInRoles(budget: CallBudget, query: string, company?: string): Promise<Role[]> {
-  const input: Record<string, unknown> = { query, limit: LIMIT, sortBy: 'date' };
+  const input: Record<string, unknown> = { query, limit: LIMIT };
   if (company) input.company = company;
   const out = await budget.run<LinkedInJobsOutput>('linkedin.jobs', input);
   return (out?.data?.items ?? [])
